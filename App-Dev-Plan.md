@@ -31,7 +31,7 @@ Following is a set of activities as per the application flow:
 * Dislike a restaurant
 
 # Views
-Please refer to document DraftMockups.pdf which contains a list of screens to be developed along with the basic user interface elements.
+Please refer to document [Mockups](https://github.com/speedoholic/lunchtime/wiki/Mockups) which contains a list of screens to be developed along with the basic user interface elements.
 
 # Models
 Following is a list of models that need to be stored using Realm:
